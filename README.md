@@ -1,6 +1,6 @@
 # midterm-machine-learning-uas
 
-# Final Term – Machine Learning: End-to-End Deep Learning Pipelines
+# Final Term – Machine Learning: End-to-End 
 
 ## 👤 Identitas
 
