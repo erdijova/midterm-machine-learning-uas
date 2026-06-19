@@ -49,18 +49,6 @@ Memprediksi probabilitas sebuah transaksi online bersifat fraud menggunakan data
 6. Experiment tracking dengan MLflow (nested run per trial + final run)
 7. Evaluasi pada test set
 
-### Hasil Evaluasi (Test Set)
-
-| Metrik | Nilai |
-|---|---|
-| Accuracy | `____` |
-| Precision | `____` |
-| Recall | `____` |
-| F1-Score | `____` |
-| ROC-AUC | `____` |
-| PR-AUC | `____` |
-
-> ⚠️ Isi tabel di atas dengan nilai dari `test_metrics` setelah notebook dijalankan. Karena data sangat imbalance (fraud hanya minoritas kecil dari total transaksi), **Recall** dan **PR-AUC** lebih representatif untuk menilai performa dibanding Accuracy saja.
 
 ### Kesimpulan Singkat
 _Lihat bagian "Kesimpulan" di akhir notebook untuk analisis lengkap (performa model, hyperparameter paling berpengaruh, trade-off precision-recall, dan langkah lanjutan)._
@@ -81,16 +69,6 @@ Memprediksi tahun rilis sebuah lagu (`year`) berdasarkan 90 fitur audio numerik 
 6. Evaluasi pada test set (metrik dikembalikan ke skala tahun asli)
 7. Interpretasi model dengan **LIME** (kontribusi fitur per sample)
 
-### Hasil Evaluasi (Test Set)
-
-| Metrik | Nilai |
-|---|---|
-| MSE | `____` |
-| RMSE | `____` tahun |
-| MAE | `____` tahun |
-| R² | `____` |
-
-> ⚠️ Isi tabel di atas dengan nilai dari `test_metrics` setelah notebook dijalankan. RMSE/MAE dapat dibaca langsung sebagai "rata-rata kesalahan prediksi dalam tahun".
 
 ### Kesimpulan Singkat
 _Lihat bagian "Kesimpulan" di akhir notebook untuk analisis lengkap (akurasi prediksi, hyperparameter paling berpengaruh, fitur audio paling berkontribusi berdasarkan LIME, dan langkah lanjutan)._
